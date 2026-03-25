@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Tokens y credenciales
+**/token*
+**/secret*
+**/credential*
+
+# Backups locales
+*.backup
+*.bak
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (si aplica)
+node_modules/
+npm-debug.log*

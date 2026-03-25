@@ -1,0 +1,15 @@
+[
+  {
+    "pid": 33400,
+    "sessionId": "67043724-f1e4-45b3-a7c2-7461a7dc3982",
+    "cwd": "/Users/juancarlosizquierdogonzalez/.openclaw/workspace",
+    "startedAt": 1774360908333
+  },
+  {
+    "pid": 58976,
+    "sessionId": "46ecbf8b-f5de-41c7-82b1-5cf8acde17b4",
+    "cwd": "/Users/juancarlosizquierdogonzalez",
+    "startedAt": 1774473798509,
+    "kind": "interactive"
+  }
+]

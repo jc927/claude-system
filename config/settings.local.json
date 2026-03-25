@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//usr/local/bin/**)",
+      "Bash(claude --version)",
+      "Bash(find ~/.claude -name *.db -o -name *vector* -o -name *embedding*)",
+      "Bash(cat ~/.claude/session-env/*)",
+      "Bash(find ~/.claude -name *mcp* -o -name *context*)",
+      "Bash(cat:*)",
+      "Bash(chmod:*)",
+      "Bash(ls:*)",
+      "Bash(~/.openclaw/workspace/reindex-l3.sh)",
+      "Bash(find ~/.claude -name CLAUDE.md -o -name *.db)",
+      "Bash(mcporter list:*)",
+      "Bash(npm install:*)"
+    ]
+  }
+}

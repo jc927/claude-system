@@ -1,0 +1,5 @@
+mcporter 0.7.3 — Listing 3 server(s) (per-server timeout: 30s)
+- postgres (1 tool, 1.0s)
+- github (26 tools, 1.0s)
+- filesystem (14 tools, 1.2s)
+✔ Listed 3 servers (3 healthy).
